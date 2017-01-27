@@ -7,3 +7,9 @@ install libfontconfig1-dev first
 Add the library path to "/etc/ld.so.conf", and then updating it via "sudo ldconfig". 
 
 ref: https://groups.google.com/forum/#!topic/spyderlib/zUPW9O-wViM
+
+## anaconda could not run arrayfire
+
+shows "libstdc++.so.6: version `CXXABI_1.3.8' not found". 
+
+Add "/usr/lib/" to "/etc/ld.so.conf", then updating it via "sudo ldconfig". 
