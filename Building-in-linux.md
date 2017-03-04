@@ -6,7 +6,8 @@ install libfontconfig1-dev first
 
 Add the library path
 
-`/usr/local/cuda-8.0/lib64/:/usr/local/cuda-8.0/nvvm/lib64/`
+`/usr/local/cuda-8.0/lib64/
+/usr/local/cuda-8.0/nvvm/lib64/`
 
 to "/etc/ld.so.conf", and then updating it via "sudo ldconfig". 
 
