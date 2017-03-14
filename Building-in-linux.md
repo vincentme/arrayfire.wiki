@@ -25,7 +25,8 @@ Add "/usr/lib/" to "/etc/ld.so.conf", then updating it via "sudo ldconfig".
 
 sudo apt-get install gcc-5 g++-5
 
+`
 export CC=/usr/bin/gcc-5
 export CXX=/usr/bin/g++-5
 cmake /path/to/your/project
-make
+make'
