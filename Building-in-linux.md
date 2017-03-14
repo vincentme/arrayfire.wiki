@@ -6,8 +6,9 @@ install libfontconfig1-dev first
 
 Add the library path
 
-/usr/local/cuda-8.0/li`b64/`
-`/usr/local/cuda-8.0/nvv`m/lib64/
+`/usr/local/cuda-8.0/lib64/`
+
+`/usr/local/cuda-8.0/nvvm/lib64/`
 
 to "/etc/ld.so.conf", and then updating it via "sudo ldconfig". 
 
@@ -26,6 +27,9 @@ sudo apt-get install gcc-5 g++-5
 
 
 `export CC=/usr/bin/gcc-5`
+
 `export CXX=/usr/bin/g++-5`
+
 `cmake /path/to/your/project`
+
 `make`
