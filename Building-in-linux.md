@@ -37,21 +37,21 @@ sudo apt-get install gcc-5 g++-5
 
 
 https://stackoverflow.com/questions/7832892/how-to-change-the-default-gcc-compiler-in-ubuntu
-Here's a complete example of jHackTheRipper's answer for the TL;DR crowd. :-) In this case, I wanted to run g++-4.5 on an Ubuntu system that defaults to 4.6. As root:
+> Here's a complete example of jHackTheRipper's answer for the TL;DR crowd. :-) In this case, I wanted to run g++-4.5 on an Ubuntu system that defaults to 4.6. As root:
 
-apt-get install g++-4.5
-update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.6 100
-update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.5 50
-update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.6 100
-update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.5 50
-update-alternatives --install /usr/bin/cpp cpp-bin /usr/bin/cpp-4.6 100
-update-alternatives --install /usr/bin/cpp cpp-bin /usr/bin/cpp-4.5 50
-update-alternatives --set g++ /usr/bin/g++-4.5
-update-alternatives --set gcc /usr/bin/gcc-4.5
-update-alternatives --set cpp-bin /usr/bin/cpp-4.5
-Here, 4.6 is still the default (aka "auto mode"), but I explicitly switch to 4.5 temporarily (manual mode). To go back to 4.6:
+> apt-get install g++-4.5
+> update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.6 100
+> update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.5 50
+> update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.6 100
+> update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.5 50
+> update-alternatives --install /usr/bin/cpp cpp-bin /usr/bin/cpp-4.6 100
+> update-alternatives --install /usr/bin/cpp cpp-bin /usr/bin/cpp-4.5 50
+> update-alternatives --set g++ /usr/bin/g++-4.5
+> update-alternatives --set gcc /usr/bin/gcc-4.5
+> update-alternatives --set cpp-bin /usr/bin/cpp-4.5
+> Here, 4.6 is still the default (aka "auto mode"), but I explicitly switch to 4.5 temporarily (manual mode). To go back to 4.6:
 
-update-alternatives --auto g++
-update-alternatives --auto gcc
-update-alternatives --auto cpp-bin
-(Note the use of cpp-bin instead of just cpp. Ubuntu already has a cpp alternative with a master link of /lib/cpp. Renaming that link would remove the /lib/cpp link, which could break scripts.)
+> update-alternatives --auto g++
+> update-alternatives --auto gcc
+> update-alternatives --auto cpp-bin
+> (Note the use of cpp-bin instead of just cpp. Ubuntu already has a cpp alternative with a master link of /lib/cpp. Renaming that link would remove the /lib/cpp link, which could break scripts.)
