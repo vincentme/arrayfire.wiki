@@ -56,12 +56,7 @@ Here, 4.6 is still the default (aka "auto mode"), but I explicitly switch to 4.5
 (Note the use of cpp-bin instead of just cpp. Ubuntu already has a cpp alternative with a master link of /lib/cpp. Renaming that link would remove the /lib/cpp link, which could break scripts.)
 
 
-
-
-
-87
-down vote
-accepted
+# install cuDNN
 Step 0: Install cuda from the standard repositories. (See How can I install CUDA on Ubuntu 16.04?)
 
 Step 1: Register an nvidia developer account and download cudnn here (about 80 MB)
