@@ -54,3 +54,23 @@ Here, 4.6 is still the default (aka "auto mode"), but I explicitly switch to 4.5
     update-alternatives --auto gcc
     update-alternatives --auto cpp-bin
 (Note the use of cpp-bin instead of just cpp. Ubuntu already has a cpp alternative with a master link of /lib/cpp. Renaming that link would remove the /lib/cpp link, which could break scripts.)
+
+
+
+
+
+87
+down vote
+accepted
+Step 0: Install cuda from the standard repositories. (See How can I install CUDA on Ubuntu 16.04?)
+
+Step 1: Register an nvidia developer account and download cudnn here (about 80 MB)
+
+Step 2: Check where your cuda installation is. For the installation from the repository it is /usr/lib/... and /usr/include. Otherwise, it will be /usr/local/cuda/ or /usr/local/cuda-<version>. You can check it with which nvcc or ldconfig -p | grep cuda
+
+Step 3: Copy the files:
+
+    $ cd folder/extracted/contents
+    $ sudo cp -P include/cudnn.h /usr/include
+    $ sudo cp -P lib64/libcudnn* /usr/lib/x86_64-linux-gnu/
+    $ sudo chmod a+r /usr/lib/x86_64-linux-gnu/libcudnn*
